@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://3ym8skqo04r1"]
+
+[ext_resource type="Texture2D" uid="uid://burlpo0tfaep1" path="res://sprites/120x80_PNGSheets/_Idle.png" id="1_wf2ox"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8yuya"]
+radius = 7.0
+height = 24.0
+
+[node name="Node2D" type="Node2D"]
+
+[node name="player" type="CharacterBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player"]
+shape = SubResource("CapsuleShape2D_8yuya")
+
+[node name="Camera2D" type="Camera2D" parent="player"]
+
+[node name="Agent animator" type="Node2D" parent="player"]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="player"]
+
+[node name="Sprite2D" type="Sprite2D" parent="player"]
+
+[node name="Idle" type="Sprite2D" parent="player"]
+position = Vector2(0, -1.9999999)
+scale = Vector2(0.631579, 0.6191861)
+texture = ExtResource("1_wf2ox")
+region_enabled = true
+region_rect = Rect2(36, 37.5, 38, 43)
